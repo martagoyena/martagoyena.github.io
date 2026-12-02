@@ -1,229 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pericardiocentesis XR Training | Marta Goyena</title>
-  <meta name="description" content="Comparing controllers, hand tracking and haptic gloves in an XR simulation of pericardiocentesis.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="../project.css">
-  <script src="../script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pericardiocentesis XR Training | Marta Goyena</title>
+<meta name="description" content="Exploring interaction methods for XR-based pericardiocentesis training, from the technical and the human side.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
 </head>
-<body>
-  <div class="progress" aria-hidden="true"></div>
+<body class="page">
+<div class="ph-top"><a class="name" href="../index.html">Marta Goyena</a><a class="back" href="../index.html#projects">← Projects</a></div>
+<main class="proj-wrap">
+  <p class="kicker">Project · Medical XR training</p>
+  <h1>Pericardiocentesis XR Training</h1>
+  <p class="lede">An immersive simulation of a clinical procedure, used to examine how different input devices (controllers, hand tracking and haptic gloves) shape the way people manipulate virtual instruments.</p>
 
-  <header class="topbar">
-    <div class="wrap">
-      <a class="brand" href="../index.html#top">Marta Goyena</a>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="../index.html#about">About</a></li>
-          <li><a href="../index.html#publications">Publications</a></li>
-          <li><a href="../index.html#projects" aria-current="true">Projects</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <div class="hero-media"><p><strong>Media placeholder</strong><br>Add a screenshot of the simulation or the experimental setup.</p></div>
 
-  <main>
-    <div class="project-hero">
-      <div class="wrap">
-        <p class="breadcrumb"><a href="../index.html#projects">← Back to projects</a></p>
-        <h1>Pericardiocentesis XR Training</h1>
-        <p class="lede">
-          How should a learner handle virtual medical instruments in XR? I compare
-          controllers, hand tracking and haptic gloves in an immersive simulation of
-          pericardiocentesis, and I gather feedback from healthcare professionals.
-        </p>
-        <div class="project-meta">
-          <span>Medical XR training</span>
-          <span>Multimodal interaction</span>
-          <span>Haptic feedback</span>
-          <span>User evaluation</span>
-        </div>
-        <div class="btns">
-          <!-- TODO: replace # with the GitHub repository URL and the demo video URL -->
-          <a class="btn primary" href="#" target="_blank" rel="noopener">View code on GitHub</a>
-          <a class="btn ghost" href="#" target="_blank" rel="noopener">Watch the demo</a>
-        </div>
+  <div class="legend" aria-hidden="true"><span class="t">The technical side</span><span></span><span class="h">The human side</span></div>
 
-        <figure class="shot project-hero-media">
-          <!-- To add a photo: replace the div below with <img src="../images/pericardiocentesis-hero.jpg" alt="Describe the photo"> -->
-          <div class="ph">Photo: a participant using the simulation</div>
-          <figcaption>Add a caption that says who is doing what, for example the interaction method being tested.</figcaption>
-        </figure>
-      </div>
-    </div>
+  <div class="pairs">
+    <article class="pair">
+      <div class="side t"><p class="tag-t">Technical</p><h3>Three input methods</h3>
+        <p>The same procedure can be carried out with controllers, with hand tracking, or with SenseGlove Nova 2 haptic gloves.</p></div>
+      <div class="thread" aria-hidden="true"></div>
+      <div class="side h"><p class="tag-h">Human</p><h3>What each one asks of the person</h3>
+        <p>Does the device feel natural to someone learning a clinical procedure? Does it let them focus on the task instead of on the interface?</p>
+        <p><span class="todo">Add here what you observed or heard from clinicians.</span></p></div>
+    </article>
 
-    <section class="detail-section">
-      <div class="wrap detail-grid">
-        <div class="detail-copy">
-          <h2>Why this project</h2>
-          <p>
-            Pericardiocentesis is a clinical procedure that removes fluid from the space
-            around the heart. It is hands-on and high-stakes, so a safe place to practise
-            it is valuable.
-          </p>
-          <p>
-            In an XR simulator, the way a learner holds and moves virtual instruments is
-            part of the learning experience. Controllers, tracked hands and haptic gloves
-            each change how natural and precise that feels, so I want to test which one
-            works best for this task instead of assuming.
-          </p>
-        </div>
+    <article class="pair">
+      <div class="side t"><p class="tag-t">Technical</p><h3>Setup and calibration</h3>
+        <p>Unity prototype for an HTC XR Elite, with glove setup and hand calibration as part of the workflow.</p></div>
+      <div class="thread" aria-hidden="true"></div>
+      <div class="side h"><p class="tag-h">Human</p><h3>Who has to live with it</h3>
+        <p>Every extra setup step falls on a learner or an instructor. Calibration has to work for different hands and in real sessions.</p>
+        <p><span class="todo">Add a concrete example of a setup issue with real users.</span></p></div>
+    </article>
 
-        <aside class="detail-card facts">
-          <h3>At a glance</h3>
-          <dl>
-            <dt>My role</dt>
-            <dd>XR interaction and evaluation</dd>
-            <dt>Starting point</dt>
-            <dd>An existing XR simulation of the procedure <span class="todo">credit the original authors</span></dd>
-            <dt>Hardware</dt>
-            <dd>HTC XR Elite, SenseGlove Nova 2 gloves</dd>
-            <dt>Software</dt>
-            <dd>Unity</dd>
-            <dt>Feedback from</dt>
-            <dd>Healthcare professionals</dd>
-          </dl>
-        </aside>
-      </div>
-    </section>
+    <article class="pair">
+      <div class="side t"><p class="tag-t">Technical</p><h3>Measuring interaction</h3>
+        <p>Movement and interaction data recorded during the task, alongside standard questionnaires.</p>
+        <ul><li>SUS (usability)</li><li>NASA-TLX (workload)</li><li>SSQ / SSSQ (simulator sickness)</li><li>IPQ (presence)</li></ul></div>
+      <div class="thread" aria-hidden="true"></div>
+      <div class="side h"><p class="tag-h">Human</p><h3>How it actually feels</h3>
+        <p>Numbers only tell part of the story. Open-ended feedback from professionals explains why a method felt right or wrong.</p>
+        <p><span class="todo">Add one real comment or finding from professionals.</span></p></div>
+    </article>
+  </div>
 
-    <section class="detail-section questions">
-      <div class="wrap">
-        <h2>What I want to find out</h2>
-        <p class="section-lede">Four questions guide the study, each with the reason I am asking it.</p>
-        <ol class="rq-list">
-          <li class="rq">
-            <h3>How do controllers, hand tracking and haptic gloves compare for handling virtual instruments in this procedure?</h3>
-            <p><strong>Why:</strong> each device changes how natural and precise the task feels, and the best choice for training should be tested.</p>
-          </li>
-          <li class="rq">
-            <h3>How do these methods affect usability, workload, presence and comfort?</h3>
-            <p><strong>Why:</strong> a training tool only helps if learners can focus on the procedure instead of fighting the interface.</p>
-          </li>
-          <li class="rq">
-            <h3>What can movement and interaction data show about how people carry out the task?</h3>
-            <p><strong>Why:</strong> questionnaires capture opinions, while tracking data shows what users actually do.</p>
-          </li>
-          <li class="rq">
-            <h3>How do healthcare professionals judge each method for training?</h3>
-            <p><strong>Why:</strong> clinicians know the real procedure, so their feedback tells us what is realistic and useful.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+  <section class="meet" aria-labelledby="rq">
+    <p class="k">Where they meet</p>
+    <h2 id="rq">How do different input methods change the way learners handle virtual medical instruments, and how do they experience it? <span class="todo">Edit this question.</span></h2>
+  </section>
 
-    <section class="detail-section">
-      <div class="wrap">
-        <h2>Three ways to interact</h2>
-        <div class="projects">
-          <article class="detail-card method">
-            <figure class="shot">
-              <div class="ph">Photo: controllers</div>
-            </figure>
-            <h3>Controllers</h3>
-            <p>A tracked, handheld input method for picking up and moving the virtual instruments.</p>
-          </article>
-
-          <article class="detail-card method">
-            <figure class="shot">
-              <div class="ph">Photo: hand tracking</div>
-            </figure>
-            <h3>Hand tracking</h3>
-            <p>Users interact with their own tracked hands, without holding any device.</p>
-          </article>
-
-          <article class="detail-card method">
-            <figure class="shot">
-              <div class="ph">Photo: haptic gloves</div>
-            </figure>
-            <h3>Haptic gloves</h3>
-            <p>SenseGlove Nova 2 gloves add haptic feedback. Their setup and hand calibration are part of the workflow.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="detail-section">
-      <div class="wrap detail-grid">
-        <div class="detail-copy">
-          <h2>What I do</h2>
-          <p>
-            I work on the interaction and the evaluation. That means integrating the
-            alternative input devices, handling their setup and calibration, and studying
-            how users interact with the virtual instruments during the procedure.
-          </p>
-          <p>
-            The evaluation combines questionnaires with data about users’ movements and
-            interactions, plus open feedback from the professionals who try it.
-          </p>
-        </div>
-
-        <aside class="detail-card">
-          <h3>What I measure</h3>
-          <ul>
-            <li>Usability, with SUS</li>
-            <li>Workload, with NASA-TLX</li>
-            <li>Simulator sickness, with SSQ or SSSQ as applicable</li>
-            <li>Presence, with IPQ</li>
-            <li>Movement and interaction data</li>
-            <li>Open-ended feedback</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section class="detail-section">
-      <div class="wrap">
-        <h2>Setup in practice</h2>
-        <div class="gallery">
-          <figure class="shot">
-            <div class="ph">Photo: the experimental setup</div>
-            <figcaption>The headset, gloves and workspace used in the study.</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="ph">Photo: glove calibration</div>
-            <figcaption>Calibrating the haptic gloves before a session.</figcaption>
-          </figure>
-          <figure class="shot">
-            <div class="ph">Screenshot: the simulation</div>
-            <figcaption>The virtual scene as the learner sees it.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="detail-section">
-      <div class="wrap detail-grid">
-        <div class="detail-copy">
-          <h2>Where it stands</h2>
-          <p><span class="todo">Add the current status, for example: data collection under way, analysis in progress, first results, or next steps.</span></p>
-        </div>
-
-        <aside class="detail-card">
-          <h3>Code and resources</h3>
-          <ul class="link-list">
-            <!-- TODO: replace each # with the real URL -->
-            <li><a href="#" target="_blank" rel="noopener">GitHub repository</a></li>
-            <li><a href="#" target="_blank" rel="noopener">Demo video</a></li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section class="detail-section">
-      <div class="wrap">
-        <a class="back-link" href="../index.html#projects">← Back to all projects</a>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="wrap">© 2026 Marta Goyena</div></footer>
+  <div class="links">
+    <span class="chip">Spatial interaction</span><span class="chip">Multimodal input</span><span class="chip">Haptic devices</span><span class="chip">XR training</span><span class="chip">User-centred evaluation</span>
+  </div>
+  <p class="links"><a class="btn primary" href="#">Code on GitHub (add link)</a></p>
+</main>
 </body>
 </html>

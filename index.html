@@ -1,82 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Marta Goyena | XR Researcher</title>
-  <meta name="description" content="Marta Goyena is a PhD researcher in XR interaction methods and inclusive design for therapy and training.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="timeline.css">
-  <link rel="stylesheet" href="outreach.css">
-  <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marta Goyena | XR Researcher</title>
+<meta name="description" content="Marta Goyena is a PhD researcher in XR interaction methods and inclusive design for therapy and training.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="timeline.css"><link rel="stylesheet" href="outreach.css">
+<script src="script.js" defer></script>
 </head>
-
 <body>
-  <div class="progress" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <div class="wrap">
-      <a class="brand" href="#top">Marta Goyena</a>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#timeline">Timeline</a></li>
-          <li><a href="#publications">Publications</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#outreach">Outreach</a></li>
-          <!--<li><a href="#news">News</a></li>-->
-          <li><a href="#beyond-research">Beyond Research</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <div class="hero">
-      <div class="wrap">
-        <div>
-          <h1 class="rise" style="--d:0ms">Marta Goyena</h1>
-          <p class="role rise" style="--d:120ms">
-            PhD researcher in XR interaction and inclusive design
-          </p>
-          <p class="lede rise" style="--d:240ms">
-            I investigate how people interact with XR through head movement,
-            controllers, hand tracking and haptic gloves. My work combines
-            interaction evaluation with inclusive, user-centred approaches to
-            immersive therapy and training.
-          </p>
-          <div class="btns rise" style="--d:360ms">
-            <a class="btn primary" href="#publications">Read my publications</a>
-            <a class="btn ghost" href="#contact">Get in touch</a>
-          </div>
-        </div>
-
-        <div class="stage rise" style="--d:200ms" aria-label="Research affiliations">
-          <span class="layer l1" aria-hidden="true"></span>
-          <span class="layer l2" aria-hidden="true"></span>
-          <span class="layer l3" aria-hidden="true"></span>
-          <aside class="affil">
-            <h2>Affiliations</h2>
-            <dl>
-              <dt>Universidad Politécnica de Madrid</dt>
-              <dd>PhD researcher, Grupo de Tratamiento de Imágenes (GTI)</dd>
-              <dt>Previously: Nokia TECSS, XR Lab</dt>
-              <dd>Worked on the Incluverso 5G project</dd>
-            </dl>
-          </aside>
-        </div>
-      </div>
-    </div>
-
-    <section id="about" class="about">
-      <div class="wrap">
-        <h2 class="sec">About</h2>
+<main class="home" id="home">
+  <div class="stage" aria-hidden="true">
+    <div class="layer tech"></div>
+    <div class="layer human" id="humanLayer"></div>
+  </div>
+  <div class="intro">
+    <p class="kicker">Universidad Politécnica de Madrid · GTI</p>
+    <h1>Marta Goyena</h1>
+    <p class="role">PhD researcher in XR interaction and inclusive design</p>
+    <p class="hint">Move across the page: the technical and the human side are woven together.</p>
+  </div>
+  <nav class="tiles" aria-label="Main navigation">
+    <a href="#about"><b>About</b><i>who I am</i></a>
+    <a href="#timeline"><b>Timeline</b><i>2017 → now</i></a>
+    <a href="#publications"><b>Publications</b><i>9 papers</i></a>
+    <a href="#projects"><b>Projects</b><i>3 selected</i></a>
+    <a href="#outreach"><b>Outreach</b><i>5 events</i></a>
+    <a href="#beyond-research"><b>Beyond</b><i>outside the lab</i></a>
+    <a href="#contact"><b>Contact</b><i>say hi</i></a>
+  </nav>
+</main>
+  <section class="panel" id="p-about" aria-labelledby="t-about" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-about">About</h2><nav class="mini" aria-label="Sections"><a href="#about" aria-current="true">About</a><a href="#timeline">Timeline</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
         <p>
           I’m a researcher and PhD student at the Universidad Politécnica de
           Madrid (UPM), where I investigate interaction methods in XR, including
@@ -105,18 +65,20 @@
           <li>User-centred evaluation</li>
         </ul>
       </div>
-    </section>
-
-    <section id="timeline">
-      <div class="wrap">
-        <h2 class="sec">Timeline</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-timeline" aria-labelledby="t-timeline" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-timeline">Timeline</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline" aria-current="true">Timeline</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
         <!-- To use a real logo: replace the text inside each <span class="logo"> with
              <img src="images/logos/upna.png" alt="UPNA logo"> (same idea for the others). -->
         <ol class="timeline">
           <li class="tl-item">
             <time class="tl-date" datetime="2017">2017 – 2022</time>
             <div class="tl-card">
-              <span class="logo" aria-hidden="true">UPNA</span>
+              <span class="logo"><img src="images/logos/upna.png" alt="UPNA logo"></span>
               <div>
                 <h3>Bachelor’s degree in Telecommunication Engineering</h3>
                 <p>Universidad Pública de Navarra (UPNA)</p>
@@ -127,7 +89,7 @@
           <li class="tl-item">
             <time class="tl-date" datetime="2022-01">January – June 2022</time>
             <div class="tl-card">
-              <span class="logo" aria-hidden="true">ESIEE</span>
+              <span class="logo"><img src="images/logos/ESIEE.jpg" alt="ESIEE logo"></span>
               <div>
                 <h3>Erasmus stay in Paris</h3>
                 <p>ESIEE Paris, in the last part of my degree. I developed a brain-computer interface for prosthesis control.</p>
@@ -191,11 +153,13 @@
           </li>
         </ol>
       </div>
-    </section>
-
-    <section id="publications">
-      <div class="wrap">
-        <h2 class="sec">Publications</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-publications" aria-labelledby="t-publications" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-publications">Publications</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#publications" aria-current="true">Publications</a><a href="#projects">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
 
         <div class="filters" role="group" aria-label="Filter publications by type">
           <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -299,11 +263,13 @@
 
         <p class="more"><a href="https://scholar.google.com/citations?user=PVlUrEcAAAAJ&amp;hl=en" target="_blank" rel="noopener">See the full list on Google Scholar</a></p>
       </div>
-    </section>
-
-    <section id="projects">
-      <div class="wrap">
-        <h2 class="sec">Selected projects</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-projects" aria-labelledby="t-projects" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-projects">Projects</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#publications">Publications</a><a href="#projects" aria-current="true">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
         <div class="projects">
 
           <article class="proj">
@@ -330,7 +296,7 @@
                 <li>User evaluation</li>
                 <li>Qualitative analysis</li>
               </ul>
-              <a class="project-link" href="projects/cognitive-training.html">Explore project →</a>
+              <a class="project-link" href="projects/entrenamientocognitivo.html">Explore project →</a>
             </div>
           </article>
 
@@ -350,11 +316,13 @@
 
         </div>
       </div>
-    </section>
-
-    <section id="outreach">
-      <div class="wrap">
-        <h2 class="sec">Research Outreach</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-outreach" aria-labelledby="t-outreach" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-outreach">Outreach</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#outreach" aria-current="true">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
         <!-- To add a photo: replace each <div class="ph">Add a photo</div> with
              <img src="images/outreach/name.jpg" alt="Describe the photo"> -->
         <div class="outreach-grid">
@@ -429,26 +397,13 @@
           </article>
         </div>
       </div>
-    </section>
-    
-    <!--
-    <section id="news">
-      <div class="wrap">
-        <h2 class="sec">News</h2>
-        <ul class="news">
-          <li><time datetime="2025-03">March 2025</time><span>Accepted to the Doctoral Consortium at the IEEE VR Workshop, Saint-Malo, France.</span></li>
-          <li><time datetime="2025-02">February 2025</time><span>Presented XR tools for cognitive therapy at the International Day of Women and Girls in Science, Madrid.</span></li>
-          <li><time datetime="2024-11">November 2024</time><span>Demonstrated the Incluverso 5G XR project at Semana de la Ciencia, Madrid.</span></li>
-          <li><time datetime="2024-09">September 2024</time><span>Won the Best Demo Award at IEEE PIMRC, Valencia.</span></li>
-          <li><time datetime="2024-04">April 2024</time><span>Presented inclusive XR therapies at Bio Med &amp; Tech Talks, Granada.</span></li>
-        </ul>
-      </div>
-    </section>
-    -->
-
-    <section id="beyond-research">
-      <div class="wrap">
-        <h2 class="sec">Beyond Research</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-beyond-research" aria-labelledby="t-beyond-research" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-beyond-research">Beyond Research</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research" aria-current="true">Beyond Research</a><a href="#contact">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
 
         <p>
           Outside my research, I enjoy activities that combine creativity,
@@ -492,11 +447,13 @@
 
         </div>
       </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <h2 class="sec">Contact</h2>
+    </div>
+  </section>
+  <section class="panel" id="p-contact" aria-labelledby="t-contact" hidden>
+    <div class="panel-head"><button class="back" data-go="home">← Home</button><h2 id="t-contact">Contact</h2><nav class="mini" aria-label="Sections"><a href="#about">About</a><a href="#timeline">Timeline</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#outreach">Outreach</a><a href="#beyond-research">Beyond Research</a><a href="#contact" aria-current="true">Contact</a></nav></div>
+    <div class="panel-body">
+      <div class="pw">
+        
         <p>I’m open to research collaborations in XR, accessibility and human–computer interaction.</p>
         <div class="btns">
           <a class="btn primary" href="https://www.linkedin.com/in/marta-goyena-morata-b63365236" target="_blank" rel="noopener">LinkedIn</a>
@@ -504,11 +461,7 @@
           <a class="btn ghost" href="files/Marta-Goyena-CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">© 2026 Marta Goyena</div>
-  </footer>
+    </div>
+  </section>
 </body>
 </html>

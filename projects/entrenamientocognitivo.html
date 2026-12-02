@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inclusive XR Cognitive Training | Marta Goyena</title>
+<meta name="description" content="Inclusive immersive cognitive training for job reintegration of adults with intellectual disabilities, from the technical and the human side.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+.band{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;margin:3.5rem 0}
+.band.flip .band-img{order:2}
+.band-img{margin:0}
+.band-img .ph-img{aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:1rem;border:1.5px dashed currentColor;border-radius:8px;opacity:.75;overflow:hidden;font-size:.95rem}
+.band-img img{width:100%;height:100%;object-fit:cover;display:block}
+.band-img figcaption{font-size:.92rem;margin-top:.5rem;opacity:.8}
+@media (max-width:760px){.band{grid-template-columns:1fr;gap:1.25rem;margin:2.5rem 0}.band.flip .band-img{order:0}}
+</style>
+</head>
+<body class="page">
+<div class="ph-top"><a class="name" href="../index.html">Marta Goyena</a><a class="back" href="../index.html#projects">← Projects</a></div>
+<main class="proj-wrap">
+  <p class="kicker">Project · Inclusive XR training</p>
+  <h1>Inclusive XR Cognitive Training</h1>
+  <p class="lede">An immersive training program for adults with intellectual disabilities, designed with them to practise job-related skills and support their reintegration into work.</p>
+
+  <figure class="hero-video" style="margin:0 0 2rem">
+    <video controls preload="metadata" playsinline style="display:block;width:100%;height:auto;border-radius:8px" aria-label="Demo video of the immersive cognitive training program">
+      <source src="../videos/TACCESS.mp4" type="video/mp4">
+      Your browser does not support embedded video. <a href="../videos/TACCESS.mp4">Download the video</a>.
+    </video>
+    <figcaption><span class="todo">Add a one-line caption: what the video shows.</span></figcaption>
+  </figure>
+
+  <section class="band" aria-labelledby="tech">
+    <figure class="band-img">
+      <div class="ph-img"><img src="../img/entrenamiento-tecnico.png" alt="Diagram of how the cognitive training program is built" onerror="this.remove()">Add a drawing or images of the technical development<br>../img/entrenamiento-tecnico.png</div>
+      <figcaption><span class="todo">Caption: what the drawing shows.</span></figcaption>
+    </figure>
+    <div class="side t">
+      <p class="tag-t">Technical</p>
+      <h2 id="tech">The technical side</h2>
+      <p>Participants complete job-related training tasks in VR using controllers, with an interface designed to keep the interaction simple and consistent.</p>
+      <p>Gaze and interactions are recorded during the program to study participants’ behaviour as they go through it.</p>
+      <p><span class="todo">Add what you developed: tools, architecture, tasks, how the data is recorded.</span></p>
+    </div>
+  </section>
+
+  <section class="band flip" aria-labelledby="human">
+    <figure class="band-img">
+      <div class="ph-img"><img src="../img/entrenamiento-diseno.jpg" alt="Participants and professionals during the co-design of the training program" onerror="this.remove()">Add a photo or sketch of the design and user experience<br>../img/entrenamiento-diseno.jpg</div>
+      <figcaption><span class="todo">Caption: what the image shows.</span></figcaption>
+    </figure>
+    <div class="side h">
+      <p class="tag-h">Human</p>
+      <h2 id="human">Design and user experience</h2>
+      <p>The program is co-designed with people with intellectual disabilities and their support professionals, and their feedback shapes each iteration.</p>
+      <p>Evaluation uses questionnaires adapted so participants can answer for themselves, combined with qualitative analysis of their own words.</p>
+      <p><span class="todo">Add a real comment from a participant or professional, and what you changed because of it.</span></p>
+    </div>
+  </section>
+
+  <section class="meet" aria-labelledby="rq">
+    <p class="k">Where they meet</p>
+    <h2 id="rq">Which interaction methods let adults with intellectual disabilities focus on the training task instead of the device, and how do they experience it? <span class="todo">Edit this question.</span></h2>
+  </section>
+
+  <div class="links">
+    <span class="chip">Inclusive design</span><span class="chip">Controller interaction</span><span class="chip">Eye tracking</span><span class="chip">Qualitative analysis</span><span class="chip">Job reintegration</span>
+  </div>
+  <p class="links"><a class="btn primary" href="#">Code on GitHub (add link)</a></p>
+</main>
+</body>
+</html>
