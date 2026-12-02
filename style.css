@@ -1,5 +1,4 @@
 /* ====== CHOOSE THE TWO HOME IMAGES HERE (see images/options/) ======
-   (black+red set: blackred-tech.svg / blackred-human.svg)
    technical side: pixelprint.svg | radar.svg | circuitprint.svg | visor.svg | headset.svg | mesh.svg | circuit.svg
    human side:     hand.svg    | fingerprint.svg | person.svg      */
 :root{--tech-img:url(images/options/blackred-tech.svg);--human-img:url(images/options/blackred-human.svg)}
