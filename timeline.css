@@ -1,4 +1,4 @@
-/* Timeline section (loaded after style.css) */
+/* Timeline section(loaded after style.css) */
 .timeline{list-style:none;margin:0;padding:0 0 0 28px;position:relative;max-width:760px}
 .timeline::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--line)}
 .tl-item{position:relative;padding-bottom:22px}

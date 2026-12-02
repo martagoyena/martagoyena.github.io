@@ -1,4 +1,4 @@
-/* Styles for the project detail pages (loaded after style.css) */
+/* Styles for the project detail pages(loaded after style.css) */
 .project-hero{padding:56px 0 48px}
 .project-hero h1{font-size:clamp(2.2rem,5vw,3.4rem)}
 .project-hero .lede{max-width:60ch}
